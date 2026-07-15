@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+work/
+output/
+*.aux
+*.log
+*.synctex.gz
+*.xdv

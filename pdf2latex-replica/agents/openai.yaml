@@ -1,0 +1,4 @@
+interface:
+  display_name: "PDF to Editable LaTeX Replica"
+  short_description: "Rebuild PDF first pages as editable LaTeX templates"
+  default_prompt: "Use $pdf2latex-replica to reconstruct this paper PDF's first page as an editable LaTeX template."
